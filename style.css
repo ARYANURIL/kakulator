@@ -1,0 +1,209 @@
+*,html,head {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.anjay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border-radius: 10px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.display {
+    background-color: aliceblue;
+    color: green;
+    width: 295px;
+    border-radius: 10px;
+    text-align: right;
+    height: 40px;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.tambahangka {
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    text-align: left;
+    margin-left: 25px;
+}
+
+#hapus_angka {
+    background-color: red;
+    width: 150px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+}
+
+#del {
+    margin-left: 8px;
+    width: 68px;
+    height: 35px;
+    border: none;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+#garis_miring {
+    margin-left: 12px;
+    width: 68px;
+    height: 35px;
+    border: none;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+.tambahangka2 {
+     width: 100%;
+    margin-top: 9px;
+    display: flex;
+    text-align: left;
+    margin-left: 5px;
+    padding-left: 10px;
+}
+
+#tambah_angka {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+.tambahangka3 {
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+    text-align: left;
+    margin-left: 5px;
+    padding-left: 10px;
+}
+
+#tambah_angka2 {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+.tambahangka4 {
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+    text-align: left;
+    margin-left: 5px;
+    padding-left: 10px;
+}
+
+#tambah_angka3 {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+.samadengan {
+    width: 100%;
+    margin-top: 7px;
+    display: flex;
+    text-align: left;
+    margin-left: 25px;
+}
+
+#nol {
+    background-color: aqua;
+    width: 150px;
+    height: 50px;
+    border: none;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+#titik {
+    margin: 5px;
+    margin-left: 8px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+#sama_dengan {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+#kali {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+#kurang {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+#tambah {
+    margin: 5px;
+    margin-left: 6px;
+    width: 68px;
+    height: 50px;
+    border: none;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: aqua;
+    border-radius: 5px;
+}

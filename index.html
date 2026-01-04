@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAKULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="anjay">
+            <div class="display" id="display">0</div>  
+            <div class="tambahangka">
+                <button id="hapus_angka" onclick="angka()">C</button>
+                <button id="del" onclick="DEL()">DEL</button>
+                <button id="garis_miring" onclick="garismiring()">/</button>
+            </div>
+            <div class="tambahangka2">
+                <button id="tambah_angka" onclick="angka('7')">7</button>
+                <button id="tambah_angka" onclick="angka('8')">8</button>
+                <button id="tambah_angka" onclick="angka('9')">9</button>
+                <button id="kali" onclick="kali()">X</button>
+            </div>     
+            <div class="tambahangka3">
+                <button id="tambah_angka2" onclick="angka2('4')">4</button>
+                <button id="tambah_angka2" onclick="angka2('5')">5</button>
+                <button id="tambah_angka2" onclick="angka2('6')">6</button>
+                <button id="kurang" onclick="kurang()">-</button>
+            </div>   
+            <div class="tambahangka4">
+                <button id="tambah_angka3" onclick="angka3('1')">1</button>
+                <button id="tambah_angka3" onclick="angka3('2')">2</button>
+                <button id="tambah_angka3" onclick="angka3('3')">3</button>
+                <button id="tambah" onclick="tambah()">+</button>
+            </div>
+            <div class="samadengan">
+                <button id="nol" onclick="nol()">0</button>
+                <button id="titik" onclick="titik()">.</button>
+                <button id="sama_dengan" onclick="sama_dengan()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
